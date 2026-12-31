@@ -1,6 +1,6 @@
 # Kush Govani
 
-Software, data and machine learning engineer. M.S. Computer Science, Stevens Institute of Technology (Dec 2026).
+Software, data and machine learning engineer. M.S. Computer Science, Stevens Institute of Technology — December 2026.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kush_Govani-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kush-govani-4ab57a281/) [![GitHub](https://img.shields.io/badge/GitHub-kush--6503-181717?logo=github&logoColor=white)](https://github.com/kush-6503)
 
@@ -20,7 +20,7 @@ I build backend, data and machine learning systems and test them properly. Looki
 
 | Degree | School | Date |
 |---|---|---|
-| M.S. Computer Science | Stevens Institute of Technology | Dec 2026 (expected) |
+| M.S. Computer Science | Stevens Institute of Technology | December 2026 |
 
 ## Experience
 
