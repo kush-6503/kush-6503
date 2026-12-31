@@ -79,4 +79,4 @@ I build backend, data and machine learning systems and test them properly. Looki
 - [Retrieval benchmark](https://github.com/kush-6503/retrieval-benchmark)
 - [Sentiment analysis service](https://github.com/kush-6503/sentiment-intelligence-platform)
 - [QLoRA fine-tuning lab](https://github.com/kush-6503/qwen-qlora-finetuning-lab) (GPU training not yet run)
-- [Todo app CI/CD](https://github.com/kush-6503/todo-devops) (team course project; fork)
+- [Todo app CI/CD pipelines](https://github.com/kush-6503/todo-cicd-devops)
