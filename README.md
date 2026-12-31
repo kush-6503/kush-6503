@@ -42,15 +42,12 @@ I build backend, data and machine learning systems and test them properly. Looki
 - Loads 1M rows into a star schema with idempotent upserts
 - Validates records and runs data-quality gates
 
-### [Clinical Trial Platform](https://github.com/kush-6503/clinical-trial-databricks-ml-platform)
-**Stack:** Databricks · PySpark · Delta Lake · MLflow · Mosaic AI
-- Medallion pipeline on synthetic data that quarantines bad and duplicate rows
-- Tracks two classical models and generates a data-quality summary with `ai_query()`
-
-### [Clinical Data MCP](https://github.com/kush-6503/clinical-data-mcp)
-**Stack:** Python · FastMCP · Databricks SQL · SQLite
-- Three read-only Model Context Protocol tools for Claude Desktop
-- Offline SQLite backend for local use
+### AI-Powered Clinical Data Product & MCP Integration Platform
+**Code:** [Data and ML platform](https://github.com/kush-6503/clinical-trial-databricks-ml-platform) · [MCP data product](https://github.com/kush-6503/clinical-data-mcp)<br>
+**Stack:** Databricks · PySpark · Delta Lake · MLflow · Mosaic AI · Python · FastMCP · Databricks SQL · SQLite
+- One project with two components that use separate synthetic data pipelines
+- Medallion pipeline that quarantines bad and duplicate rows, tracks two classical models and summarizes data quality with `ai_query()`
+- Three read-only Model Context Protocol tools for Claude Desktop, with an offline SQLite backend
 
 ### [API and Web Test Automation](https://github.com/kush-6503/api-web-test-automation)
 **Stack:** Python · Pytest · Playwright · FastAPI
