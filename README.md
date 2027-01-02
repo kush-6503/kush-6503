@@ -37,7 +37,7 @@ I build backend, data and machine learning systems and test them properly. Looki
 - Job application assistant: evaluates a resume against the whole job posting with cited evidence, tailors it and renders a PDF
 - A code-based fact guard flags many unsupported claims; it is not exhaustive, so output needs review
 - Fills application forms with Playwright; dry run by default, live submission only when enabled
-- 36 automated tests; forms tested on local replicas, not live employer sites
+- 38 automated tests; forms tested on local replicas, not live employer sites
 
 ### [BankSphere](https://github.com/kush-6503/banksphere)
 **Stack:** Java 21 · Spring Boot · React · TypeScript · PostgreSQL
@@ -72,7 +72,7 @@ I build backend, data and machine learning systems and test them properly. Looki
 | 1M rows loaded into a star schema | E-commerce ETL |
 | 25.9% lower MAE than weekly baseline | PJM Forecasting |
 | 56 automated tests | API and Web Test Automation |
-| 36 automated tests | AutoApply Studio |
+| 38 automated tests | AutoApply Studio |
 | 16 JUnit tests | BankSphere |
 
 ## Other projects
