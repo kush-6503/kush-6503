@@ -38,6 +38,7 @@ I build backend, data and machine learning systems and test them properly. Looki
 - A code-based fact guard flags many unsupported claims; it is not exhaustive, so output needs review
 - Fills application forms with Playwright; dry run by default, live submission only when enabled
 - 38 automated tests; forms tested on local replicas, not live employer sites
+- Source code is private, available for technical review on request
 
 ### [BankSphere](https://github.com/kush-6503/banksphere)
 **Stack:** Java 21 · Spring Boot · React · TypeScript · PostgreSQL
